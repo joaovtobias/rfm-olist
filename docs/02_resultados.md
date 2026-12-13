@@ -23,12 +23,14 @@ As tabelas não possuem linhas inteiras repetidas, apenas chaves repetidas, o qu
 - 0 pedidos foram aprovados antes de serem comprados
 - 680 pedidos tem data de entrega da transportadora anterior a data de aprovação
 - 20 tem data de entrega do cliente antes anterior a data de entrega da transportadora
+Esses 680 é um valor aproximado visto que foram comparados data truncadas em dia, caso tenha ocorrido uma anomalia entre pedidos feito no mesmo dia, isso não teria sido notado. As métricas não serão afetadas por essas datas incosistentes, logo serão desconsideradas.
 
 ## Preços com valor 0:
 - 0 items com preço 0
 - 383 items com frete grátis(não representa problema)
-- 9 itens sem pagamento(suspeito):
+- 9 linhas sem pagamento(suspeito):
     Dentre esses:
     - 3 com status cancelado
     - 4 com status entregue
     - 2 com status despachado
+
